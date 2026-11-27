@@ -1,4 +1,13 @@
-myvenv/
+# Python
+*.pyc
 __pycache__/
-*.py[cod]
+
+# Environment
+myvenv/
+venv/
+
+# Database
+db.sqlite3
+
+# macOS
 .DS_Store
